@@ -1,0 +1,15 @@
+{
+    "version": "1.0.0",
+    "data": {
+        "pieSocket": {
+            "list": [
+                {
+                    "mainUrl": "wss://free.blr2.piesocket.com/v3/1",
+                    "keyValues": {
+                        "api_key": "U2FsdGVkX1/CF9Z0i9VTY5h1LHRYwJKth76Icxz+RyrmoUAxH3Cr37xvvq2AFYZys4xQU4yG9wfwPx3umY84Tg=="
+                    }
+                }
+            ]
+        }
+    }
+}
