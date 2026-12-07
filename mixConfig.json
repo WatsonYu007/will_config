@@ -10,6 +10,22 @@
                     }
                 }
             ]
+        },
+        "frp": {
+            "list": [
+                {
+                    "name": "jfMac",
+                    "port": "6000"
+                },
+                {
+                    "name": "seresMac",
+                    "port": "6001"
+                },
+                {
+                    "name": "seresWindows",
+                    "port": "6009"
+                }
+            ]
         }
     }
 }
